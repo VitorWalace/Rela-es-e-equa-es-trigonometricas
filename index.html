@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relações e Equações Trigonométricas</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>📐 Trigonometria</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#teoria">Teoria</a></li>
+                <li><a href="#circulo">Círculo</a></li>
+                <li><a href="#calculadora">Calculadora</a></li>
+                <li><a href="#exercicios">Exercícios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Relações e Equações Trigonométricas</h1>
+                <p>Domine os conceitos fundamentais da trigonometria com exemplos interativos</p>
+                <a href="#teoria" class="cta-button">Começar a Estudar</a>
+            </div>
+        </section>
+
+        <!-- Seção Teoria -->
+        <section id="teoria" class="section">
+            <div class="container">
+                <h2>📚 Fundamentos Teóricos</h2>
+                
+                <div class="teoria-grid">
+                    <div class="teoria-card">
+                        <h3>Funções Trigonométricas Básicas</h3>
+                        <div class="formulas">
+                            <p><strong>Seno:</strong> $\sin(\theta) = \frac{y}{r} = \frac{\text{cateto oposto}}{\text{hipotenusa}}$</p>
+                            <p><strong>Cosseno:</strong> $\cos(\theta) = \frac{x}{r} = \frac{\text{cateto adjacente}}{\text{hipotenusa}}$</p>
+                            <p><strong>Tangente:</strong> $\tan(\theta) = \frac{y}{x} = \frac{\sin(\theta)}{\cos(\theta)}$</p>
+                        </div>
+                    </div>
+
+                    <div class="teoria-card">
+                        <h3>Identidades Fundamentais</h3>
+                        <div class="formulas">
+                            <p><strong>Identidade Pitagórica:</strong></p>
+                            <p>$$\sin^2(\theta) + \cos^2(\theta) = 1$$</p>
+                            <p><strong>Outras identidades:</strong></p>
+                            <p>$1 + \tan^2(\theta) = \sec^2(\theta)$</p>
+                            <p>$1 + \cot^2(\theta) = \csc^2(\theta)$</p>
+                        </div>
+                    </div>
+
+                    <div class="teoria-card">
+                        <h3>Ângulos Notáveis</h3>
+                        <div class="angulos-table">
+                            <table>
+                                <tr>
+                                    <th>Ângulo</th>
+                                    <th>Seno</th>
+                                    <th>Cosseno</th>
+                                    <th>Tangente</th>
+                                </tr>
+                                <tr>
+                                    <td>0° (0 rad)</td>
+                                    <td>0</td>
+                                    <td>1</td>
+                                    <td>0</td>
+                                </tr>
+                                <tr>
+                                    <td>30° (π/6)</td>
+                                    <td>1/2</td>
+                                    <td>√3/2</td>
+                                    <td>√3/3</td>
+                                </tr>
+                                <tr>
+                                    <td>45° (π/4)</td>
+                                    <td>√2/2</td>
+                                    <td>√2/2</td>
+                                    <td>1</td>
+                                </tr>
+                                <tr>
+                                    <td>60° (π/3)</td>
+                                    <td>√3/2</td>
+                                    <td>1/2</td>
+                                    <td>√3</td>
+                                </tr>
+                                <tr>
+                                    <td>90° (π/2)</td>
+                                    <td>1</td>
+                                    <td>0</td>
+                                    <td>∞</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="teoria-card">
+                        <h3>Fórmulas de Adição</h3>
+                        <div class="formulas">
+                            <p>$\sin(a \pm b) = \sin a \cos b \pm \cos a \sin b$</p>
+                            <p>$\cos(a \pm b) = \cos a \cos b \mp \sin a \sin b$</p>
+                            <p>$\tan(a \pm b) = \frac{\tan a \pm \tan b}{1 \mp \tan a \tan b}$</p>
+                        </div>
+                    </div>
+
+                    <div class="teoria-card">
+                        <h3>Fórmulas do Arco Duplo</h3>
+                        <div class="formulas">
+                            <p>$\sin(2\theta) = 2\sin(\theta)\cos(\theta)$</p>
+                            <p>$\cos(2\theta) = \cos^2(\theta) - \sin^2(\theta)$</p>
+                            <p>$\cos(2\theta) = 2\cos^2(\theta) - 1$</p>
+                            <p>$\cos(2\theta) = 1 - 2\sin^2(\theta)$</p>
+                            <p>$\tan(2\theta) = \frac{2\tan(\theta)}{1 - \tan^2(\theta)}$</p>
+                        </div>
+                    </div>
+
+                    <div class="teoria-card">
+                        <h3>Equações Trigonométricas</h3>
+                        <div class="formulas">
+                            <p><strong>Equação básica:</strong> $\sin(x) = a$</p>
+                            <p>Solução: $x = \arcsin(a) + 2k\pi$ ou $x = \pi - \arcsin(a) + 2k\pi$</p>
+                            <p><strong>Para cosseno:</strong> $\cos(x) = a$</p>
+                            <p>Solução: $x = \arccos(a) + 2k\pi$ ou $x = -\arccos(a) + 2k\pi$</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Círculo Trigonométrico -->
+        <section id="circulo" class="section">
+            <div class="container">
+                <h2>🎯 Círculo Trigonométrico Interativo</h2>
+                <div class="circulo-container">
+                    <div class="circulo-wrapper">
+                        <canvas id="circuloCanvas" width="400" height="400"></canvas>
+                        <div class="circulo-controls">
+                            <label for="anguloSlider">Ângulo: <span id="anguloValue">0°</span></label>
+                            <input type="range" id="anguloSlider" min="0" max="360" value="0" step="1">
+                            <div class="angle-buttons">
+                                <button class="angle-btn" data-angle="0">0°</button>
+                                <button class="angle-btn" data-angle="30">30°</button>
+                                <button class="angle-btn" data-angle="45">45°</button>
+                                <button class="angle-btn" data-angle="60">60°</button>
+                                <button class="angle-btn" data-angle="90">90°</button>
+                                <button class="angle-btn" data-angle="180">180°</button>
+                                <button class="angle-btn" data-angle="270">270°</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="valores-trigonometricos">
+                        <h3>Valores das Funções</h3>
+                        <div class="valor-item">
+                            <span>Seno:</span>
+                            <span id="senoValue">0.000</span>
+                        </div>
+                        <div class="valor-item">
+                            <span>Cosseno:</span>
+                            <span id="cossenoValue">1.000</span>
+                        </div>
+                        <div class="valor-item">
+                            <span>Tangente:</span>
+                            <span id="tangenteValue">0.000</span>
+                        </div>
+                        <div class="coordenadas">
+                            <p>Coordenadas do ponto: (<span id="coordX">1.000</span>, <span id="coordY">0.000</span>)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Calculadora -->
+        <section id="calculadora" class="section">
+            <div class="container">
+                <h2>🧮 Calculadora Trigonométrica</h2>
+                <div class="calc-container">
+                    <div class="calc-input">
+                        <h3>Calcular Funções</h3>
+                        <div class="input-group">
+                            <label for="anguloInput">Ângulo:</label>
+                            <input type="number" id="anguloInput" placeholder="Digite o ângulo" step="0.1">
+                            <select id="unidadeAngulo">
+                                <option value="graus">Graus</option>
+                                <option value="radianos">Radianos</option>
+                            </select>
+                        </div>
+                        <button id="calcularBtn">Calcular</button>
+                    </div>
+                    <div class="calc-results">
+                        <h3>Resultados</h3>
+                        <div class="result-item">
+                            <span>Seno:</span>
+                            <span id="resultSeno">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Cosseno:</span>
+                            <span id="resultCosseno">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Tangente:</span>
+                            <span id="resultTangente">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Secante:</span>
+                            <span id="resultSecante">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Cossecante:</span>
+                            <span id="resultCossecante">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Cotangente:</span>
+                            <span id="resultCotangente">-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Exercícios -->
+        <section id="exercicios" class="section">
+            <div class="container">
+                <h2>📝 Exercícios Práticos</h2>
+                <div class="exercicios-container">
+                    <div class="exercicio-card" id="exercicio1">
+                        <h3>Exercício 1</h3>
+                        <p>Calcule o valor de $\sin(30°) + \cos(60°)$:</p>
+                        <div class="opcoes">
+                            <label><input type="radio" name="ex1" value="0.5"> 0.5</label>
+                            <label><input type="radio" name="ex1" value="1"> 1</label>
+                            <label><input type="radio" name="ex1" value="1.5"> 1.5</label>
+                            <label><input type="radio" name="ex1" value="2"> 2</label>
+                        </div>
+                        <button onclick="verificarResposta('ex1', '1', 'exercicio1')">Verificar</button>
+                        <div class="feedback"></div>
+                    </div>
+
+                    <div class="exercicio-card" id="exercicio2">
+                        <h3>Exercício 2</h3>
+                        <p>Se $\sin(x) = 0.6$ e $x$ está no primeiro quadrante, qual é o valor de $\cos(x)$?</p>
+                        <div class="opcoes">
+                            <label><input type="radio" name="ex2" value="0.8"> 0.8</label>
+                            <label><input type="radio" name="ex2" value="0.6"> 0.6</label>
+                            <label><input type="radio" name="ex2" value="0.4"> 0.4</label>
+                            <label><input type="radio" name="ex2" value="0.2"> 0.2</label>
+                        </div>
+                        <button onclick="verificarResposta('ex2', '0.8', 'exercicio2')">Verificar</button>
+                        <div class="feedback"></div>
+                    </div>
+
+                    <div class="exercicio-card" id="exercicio3">
+                        <h3>Exercício 3</h3>
+                        <p>Qual é o valor de $\tan(45°)$?</p>
+                        <div class="opcoes">
+                            <label><input type="radio" name="ex3" value="0"> 0</label>
+                            <label><input type="radio" name="ex3" value="1"> 1</label>
+                            <label><input type="radio" name="ex3" value="√2"> √2</label>
+                            <label><input type="radio" name="ex3" value="√3"> √3</label>
+                        </div>
+                        <button onclick="verificarResposta('ex3', '1', 'exercicio3')">Verificar</button>
+                        <div class="feedback"></div>
+                    </div>
+
+                    <div class="exercicio-card" id="exercicio4">
+                        <h3>Exercício 4</h3>
+                        <p>Resolva a equação: $\sin(x) = \frac{\sqrt{2}}{2}$ para $0 \leq x \leq 2\pi$</p>
+                        <div class="opcoes">
+                            <label><input type="radio" name="ex4" value="π/4, 3π/4"> π/4 e 3π/4</label>
+                            <label><input type="radio" name="ex4" value="π/6, 5π/6"> π/6 e 5π/6</label>
+                            <label><input type="radio" name="ex4" value="π/3, 2π/3"> π/3 e 2π/3</label>
+                            <label><input type="radio" name="ex4" value="π/2, π"> π/2 e π</label>
+                        </div>
+                        <button onclick="verificarResposta('ex4', 'π/4, 3π/4', 'exercicio4')">Verificar</button>
+                        <div class="feedback"></div>
+                    </div>
+                </div>
+
+                <div class="pontuacao">
+                    <h3>Sua Pontuação: <span id="pontos">0</span>/4</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Estudo de Trigonometria. Ferramenta educacional interativa.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
